@@ -38,7 +38,7 @@ All paper submissions must describe substantial, original, completed, and unpubl
 
 A key goal of this workshop is to foster the conversation with clinicians and clinical researchers, both at the workshop and when these papers are read in the future. We therefore include practicing clinicians and clinical researchers on our program committee, and the ability to communicate ideas, approaches, and results clearly to people who are not computational linguists will be as important as the technical quality of the work.
 
-CLPsych submissions will be submitted using [OpenReview](https://openreview.net/group?id=aclweb.org/NAACL/2027/Workshop/CLPsych). CLPsych will accept submissions of both ***long papers*** (up to eight pages of core content) and ***short papers*** (up to four pages of core content); plus unlimited references. Up to an extra page can be added in the final camera-ready version to allow space for addressing the reviewers’ comments. We require all authors to include relevant discussions of ethical considerations, impact, and limitations in the body of the paper. The limitations section does not count toward the page limit and should appear immediately before the references section. Following ACL’s policy, papers without a limitations section will be desk-rejected.
+CLPsych submissions will be submitted using [OpenReview](https://openreview.net/group?id=aclweb.org/NAACL/2027/Workshop/CLPsych); detailed information will appear at [clpsych.org](https://clpsych.org/). CLPsych will accept submissions of both ***long papers*** (up to eight pages of core content) and ***short papers*** (up to four pages of core content); plus unlimited references. Up to an extra page can be added in the final camera-ready version to allow space for addressing the reviewers’ comments. All papers must include a dedicated Limitations section and a dedicated Ethical Considerations/Statement section (see the Ethics Statement below). Neither section counts toward the page limit, and both should appear immediately before the references section. Following ACL’s policy, papers without a limitations section will be desk-rejected.
 
 Authors may optionally include appendices, but these constitute additional information and might not be looked at by reviewers. If anything in the appendix is an important part of the contribution, or important for the reviewers to assess the work, they should be a part of the main paper, and not appear in the appendix.
 
@@ -57,7 +57,20 @@ In order for the paper to appear in the proceedings, at least one author must re
 * Workshop date: June 1-5, 2027 (Exact workshop date to be announced soon)
 
 **Shared task**  
-We are still working on finalizing the shared task, more details will appear at [https://clpsych.org/shared-task/](https://clpsych.org/shared-task/). The shared task will have its own important dates, but please assume that the camera-ready paper deadline is the same as above.
+The shared task is published, please check out all the details at [https://clpsych.org/shared-task/](https://clpsych.org/shared-task/). The shared task will have its own important dates.
+
+**Ethics Statement**  
+All submitted work should adhere to ethical standards established in the relevant research fields as well as applicable legal and regulatory requirements.
+
+In submitted manuscripts, ethical considerations should be addressed throughout the paper where relevant. Empirical papers should explicitly address ethics in the Method section, including relevant ethics board approval/exemption (e.g., IRB) and human subjects protections where appropriate.
+
+All papers must additionally include a dedicated Ethical Considerations/Statement section that does not count toward the page limit. This section should address not only standard considerations concerning human subjects' rights and privacy, where applicable, but also broader potential ethical risks of the work and attempts to mitigate harm. Topics may include but are not limited to:
+
+* **Potential harm from adoption, use, or misuse:** Risks to individuals or society if the methods or technologies developed in the paper are used by others as intended or otherwise.
+* **Data biases:** Potential biases at any stage of data collection or generation, including training, archival, and prospective data, and risk implications for theory or practice.
+* **Risks of research practices:** Risks inherent in the methods or data, including practices that may be widely accepted but nonetheless raise concerns about harm or exploitation.
+
+The section should be concise and proportionate to the scope of the paper. Authors are not expected to exhaustively explore hypothetical harms but should thoughtfully consider the ethical dimensions of their work and its plausible impacts.
 
 **Organizers**  
 *clpsych\_organizers@googlegroups.com*
